@@ -1,3 +1,3 @@
-module github.com/sleeyax/smspool-go
+module github.com/tokar821/smspool
 
 go 1.22

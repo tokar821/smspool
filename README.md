@@ -2,7 +2,7 @@
 
 ## Installation
 ```bash
-$ go get github.com/sleeyax/smspool-go
+$ go get github.com/tokar821/smspool
 ```
 
 ## Usage
@@ -12,7 +12,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/sleeyax/smspool-go/sms"
+	"github.com/tokar821/smspool/sms"
 	"log"
 )
 
